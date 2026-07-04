@@ -1,0 +1,60 @@
+2026-07-04 16:51:15,688 - INFO - Job start timestamp: 2026-07-04 16:51:15
+2026-07-04 16:51:15,689 - INFO - Config loaded + validated values: seed=42 window=5 version=v1
+2026-07-04 16:51:15,703 - INFO - Rows loaded count: 10000
+2026-07-04 16:51:15,705 - ERROR - Job failed with exception
+Traceback (most recent call last):
+  File "E:\ML\primeai\run.py", line 115, in main
+    raise KeyError("CSV must contain 'close' column")
+KeyError: "CSV must contain 'close' column"
+2026-07-04 16:51:15,708 - INFO - Job end + status: error at 2026-07-04 16:51:15
+2026-07-04 16:51:59,069 - INFO - Job start timestamp: 2026-07-04 16:51:59
+2026-07-04 16:51:59,071 - INFO - Config loaded + validated values: seed=42 window=5 version=v1
+2026-07-04 16:51:59,105 - ERROR - Job failed with exception
+Traceback (most recent call last):
+  File "E:\ML\primeai\run.py", line 125, in main
+    raise KeyError("CSV must contain 'close' column")
+KeyError: "CSV must contain 'close' column"
+2026-07-04 16:51:59,108 - INFO - Job end + status: error at 2026-07-04 16:51:59
+2026-07-04 16:52:33,655 - INFO - Job start timestamp: 2026-07-04 16:52:33
+2026-07-04 16:52:33,655 - INFO - Config loaded + validated values: seed=42 window=5 version=v1
+2026-07-04 16:52:33,687 - INFO - Rows loaded count: 10000
+2026-07-04 16:52:33,687 - INFO - Starting rolling mean + signal computation
+2026-07-04 16:52:33,695 - INFO - Rolling mean computed, signal generated (valid rows: 9996)
+2026-07-04 16:52:33,699 - ERROR - Job failed with exception
+Traceback (most recent call last):
+  File "E:\ML\primeai\run.py", line 172, in main
+    signal = (df.loc[valid_mask, "close"] > rolling_mean.loc[valid_mask]).astype(int)
+  File "C:\Users\offic\AppData\Local\Programs\Python\Python310\lib\site-packages\pandas\core\ops\common.py", line 76, in new_method
+    return method(self, other)
+  File "C:\Users\offic\AppData\Local\Programs\Python\Python310\lib\site-packages\pandas\core\arraylike.py", line 56, in __gt__
+    return self._cmp_method(other, operator.gt)
+  File "C:\Users\offic\AppData\Local\Programs\Python\Python310\lib\site-packages\pandas\core\series.py", line 6119, in _cmp_method
+    res_values = ops.comparison_op(lvalues, rvalues, op)
+  File "C:\Users\offic\AppData\Local\Programs\Python\Python310\lib\site-packages\pandas\core\ops\array_ops.py", line 344, in comparison_op
+    res_values = comp_method_OBJECT_ARRAY(op, lvalues, rvalues)
+  File "C:\Users\offic\AppData\Local\Programs\Python\Python310\lib\site-packages\pandas\core\ops\array_ops.py", line 127, in comp_method_OBJECT_ARRAY
+    result = libops.vec_compare(x.ravel(), y.ravel(), op)
+  File "ops.pyx", line 173, in pandas._libs.ops.vec_compare
+TypeError: '>' not supported between instances of 'str' and 'float'
+2026-07-04 16:52:33,749 - INFO - Job end + status: error at 2026-07-04 16:52:33
+2026-07-04 16:52:52,074 - INFO - Job start timestamp: 2026-07-04 16:52:52
+2026-07-04 16:52:52,074 - INFO - Config loaded + validated values: seed=42 window=5 version=v1
+2026-07-04 16:52:52,106 - INFO - Rows loaded count: 10000
+2026-07-04 16:52:52,113 - INFO - Starting rolling mean + signal computation
+2026-07-04 16:52:52,115 - INFO - Rolling mean computed, signal generated (valid rows: 9996)
+2026-07-04 16:52:52,117 - INFO - Metrics summary: {"version": "v1", "rows_processed": 9996, "metric": "signal_rate", "value": 0.4991, "latency_ms": 3, "seed": 42, "status": "success"}
+2026-07-04 16:52:52,117 - INFO - Job end + status: success at 2026-07-04 16:52:52
+2026-07-04 16:56:15,672 - INFO - Job start timestamp: 2026-07-04 16:56:15
+2026-07-04 16:56:15,673 - INFO - Config loaded + validated values: seed=42 window=5 version=v1
+2026-07-04 16:56:15,706 - INFO - Rows loaded count: 10000
+2026-07-04 16:56:15,709 - INFO - Starting rolling mean + signal computation
+2026-07-04 16:56:15,710 - INFO - Rolling mean computed, signal generated (valid rows: 9996)
+2026-07-04 16:56:15,711 - INFO - Metrics summary: {"version": "v1", "rows_processed": 9996, "metric": "signal_rate", "value": 0.4991, "latency_ms": 1, "seed": 42, "status": "success"}
+2026-07-04 16:56:15,711 - INFO - Job end + status: success at 2026-07-04 16:56:15
+2026-07-04 17:00:12,907 - INFO - Job start timestamp: 2026-07-04 17:00:12
+2026-07-04 17:00:12,907 - INFO - Config loaded + validated values: seed=42 window=5 version=v1
+2026-07-04 17:00:12,937 - INFO - Rows loaded count: 10000
+2026-07-04 17:00:12,944 - INFO - Starting rolling mean + signal computation
+2026-07-04 17:00:12,944 - INFO - Rolling mean computed, signal generated (valid rows: 9996)
+2026-07-04 17:00:12,948 - INFO - Metrics summary: {"version": "v1", "rows_processed": 9996, "metric": "signal_rate", "value": 0.4991, "latency_ms": 1, "seed": 42, "status": "success"}
+2026-07-04 17:00:12,949 - INFO - Job end + status: success at 2026-07-04 17:00:12
